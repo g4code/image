@@ -125,7 +125,7 @@ class Process
      */
     public function imageSetTile($image, $tile)
     {
-        return $image->insert($tile);
+        return $image->insert($tile, 'top-left');
 
     }
 
